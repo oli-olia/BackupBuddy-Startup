@@ -1,9 +1,9 @@
-# BackupBuddy-Startup# BackupBuddy Startup
+# BackupBuddy
 A simple backup and recovery service for small businesses.
 
 ## Team Roles
-*   **Product Manager:** Olha 
-*   **QA Tester & Developer:** Vika
+*   **QA Tester:** Olha 
+*   **Developer:** Vika
 
 ## Project Links
 *   Presentation: BACKUPBUDDY.pdf
